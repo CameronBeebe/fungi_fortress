@@ -5,7 +5,7 @@ Draft, 2026-10-01. Based on `master` (872cbc1) and PR #1 (`seeded-world-jev-obse
 ## Goals
 
 1. A portfolio piece that shows LLM work done well: typed, validated model output; Jev (TypeSafe System One) as an observer/judge; DSPy (and later Flex/GEPA) where it earns its place.
-2. Playable on cameronbeebe.github.io, a static GitHub Pages site, with no secrets in client code.
+2. Playable on sciphi.pro, a static site on Cloudflare Workers, with no secrets in client code.
 3. A codebase that is small, testable, and deterministic everywhere except clearly fenced model calls.
 
 ## Guiding idea
