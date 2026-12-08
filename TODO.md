@@ -32,7 +32,7 @@ Living backlog. One small PR per item unless noted. Order is the proposed build 
 ## Later
 
 - Browser play via Pyodide (replace `noise`, async loop, web renderer), then optional live calls (BYO key or a small proxy).
-- Ship grown worlds on cameronbeebe.github.io.
+- Ship grown worlds on sciphi.pro.
 
 ## Done
 
